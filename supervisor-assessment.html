@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Supervisor Assessment Form.pdf</title>
+    <style>
+        body { margin: 0; padding: 0; background-color: #525659; display: flex; flex-direction: column; align-items: center; padding-top: 2rem; padding-bottom: 2rem; gap: 2rem; font-family: sans-serif; }
+        img { max-width: 900px; width: 95%; box-shadow: 0 4px 10px rgba(0,0,0,0.5); display: block; }
+        .pdf-toolbar { position: fixed; top: 0; left: 0; right: 0; height: 48px; background-color: #323639; display: flex; align-items: center; box-shadow: 0 1px 3px rgba(0,0,0,0.25); z-index: 100; padding: 0 20px; color: white; font-size: 15px; font-weight: bold; }
+        .page-content { margin-top: 48px; display: flex; flex-direction: column; gap: 2rem; align-items: center; width: 100%; }
+        @media print {
+            body { background-color: white; padding: 0; margin: 0; }
+            .pdf-toolbar { display: none; }
+            .page-content { margin-top: 0; gap: 0; }
+            img { box-shadow: none; max-width: 100%; width: 100%; page-break-after: always; margin: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="pdf-toolbar">
+        <span>Supervisor Assessment Form.pdf</span>
+    </div>
+    <div class="page-content">
+        <img src="supervisor-assessment-3.png" alt="Page 1">
+        <img src="supervisor-assessment-2.png" alt="Page 2">
+        <img src="supervisor-assessment-1.png" alt="Page 3">
+    </div>
+</body>
+</html>
